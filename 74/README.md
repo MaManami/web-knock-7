@@ -33,6 +33,12 @@ def show_todo_list() -> None:
 
     st.dataframe(task_rows, use_container_width=True)
 ```
+| 要素 | 役割 |
+| ---- | ---- |
+| `for` 文（＋ `st.write`） | リストの要素を順番に取り出して1件ずつ描画する（今回は番号付き） |
+| `st.dataframe` | 辞書のリストなどをスクロール・並び替え可能な表にして表示する関数 |
+
+
 
 app.py
 ```
