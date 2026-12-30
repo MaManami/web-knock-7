@@ -29,3 +29,6 @@ from profile import show_profile
 st.title("Hello, Streamlit!")
 show_profile()
 ```
+
+
+## 表示結果
