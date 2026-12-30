@@ -20,6 +20,13 @@ def show_profile() -> None:
     st.write("最近の出来事：免許を取れたので母と弟とドライブに行きました")
     st.image("drive.png", caption="ドライブ写真", width=250)
 ```
+| 関数 | 役割 |  |
+| ---- | ---- |---- |
+| st.header | 見出しを表示 | |
+| st.write | テキストやデータなどを汎用表示 | Markdownも解釈可能 |
+| st.image | 画像を表示 | ローカル画像パスやURLを指定（キャプションやサイズ指定も可能） |
+
+
 
 app.py
 ```
