@@ -41,7 +41,7 @@ show_profile()
 ## 表示結果
 <img src="kekka_71.png" width="1000" alt="結果スクショ">
 
-## （補足）他よく使う関数
+## （補足）他によく使う関数
 | カテゴリ | 関数 |  |
 | ---- | ---- |---- |
 | テキスト・見出し | `st.title` / `st.subheader` / `st.markdown` | ページタイトル、小見出し、Markdown記法での整形表示 |
