@@ -8,10 +8,39 @@ A：map で描画し，各要素に適切な key を付けること．key が必
 ## 部品のソースコード
 todo_list.py
 ```
+import streamlit as st
+
+
+def show_todo_list() -> None:
+    st.header("TODOリスト")
+
+    tasks = [
+        "机の片付け",
+        "算数の宿題",
+        "借りてきた本を読む",
+    ]
+
+    for i, task in enumerate(tasks, start=1):
+        st.write(f"{i}. {task}")
+
+    st.subheader("タスク一覧")
+
+    task_rows = [
+        {"id": 1, "task": "机の片付け", "status": "完了"},
+        {"id": 2, "task": "算数の宿題", "status": "進行中"},
+        {"id": 3, "task": "借りてきた本を読む", "status": "未着手"},
+    ]
+
+    st.dataframe(task_rows, use_container_width=True)
 ```
 
 app.py
 ```
+import streamlit as st
+from todo_list import show_todo_list
+
+st.title("Hello, Streamlit!")
+show_todo_list()
 ```
 
 
