@@ -40,3 +40,12 @@ show_profile()
 
 ## 表示結果
 <img src="kekka_71.png" width="1000" alt="結果スクショ">
+
+## （補足）他よく使う関数
+| カテゴリ | 関数 |  |
+| ---- | ---- |---- |
+| テキスト・見出し | `st.title` / `st.subheader` / `st.markdown` | ページタイトル、小見出し、Markdown記法での整形表示 |
+| データ・結果表示 | `st.dataframe` / `st.table` / `st.metric` | 表データのスクロール表示、固定表、KPIやスコアのカード表示 |
+| レイアウト | `st.columns` / `st.sidebar` / `st.expander` | 横並び配置、サイドバーへのメニュー集約、折りたたみ表示 |
+| 入力ウィジェット | `st.button` / `st.selectbox` / `st.slider` | 実行ボタン、プルダウン選択、数値・パラメータ調整 |
+| 状態・高速化 | `st.session_state` / `st.cache_data` | 再実行をまたいだ状態保持、重い処理やデータ読み込みのキャッシュ|
