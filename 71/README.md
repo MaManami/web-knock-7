@@ -32,3 +32,4 @@ show_profile()
 
 
 ## 表示結果
+<img src="kekka_71.png" width="500" alt="結果スクショ">
